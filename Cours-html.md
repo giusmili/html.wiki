@@ -7,6 +7,7 @@ Comment commencer son code? Tout d'abord commencer à structurer avec les balise
 <title>Ma première page</title>
 </head>
 <body>
+# Titre de niveau 1
 //ici le contenu
 </body>
 </html>
@@ -14,3 +15,5 @@ Comment commencer son code? Tout d'abord commencer à structurer avec les balise
 
 
 
+
+***
